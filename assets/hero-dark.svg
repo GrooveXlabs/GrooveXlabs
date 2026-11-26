@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Rohit Sharma — GrooveXlabs Principal Security Architecture">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="#0a0a0a"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid-dark)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow-dark)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <path d="M 24 40 L 24 24 L 40 24 M 1160 24 L 1176 24 L 1176 40 M 24 260 L 24 276 L 40 276 M 1160 276 L 1176 276 L 1176 260" fill="none" stroke="#52525b" stroke-width="1.25"/>
+
+  <circle cx="56" cy="54" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="72" y="58" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.8">GROOVEXLABS · SECURITY ENGINEERING &amp; AI INFRASTRUCTURE</text>
+  <text x="1144" y="58" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">BHAARATXA TECHNOLOGIES · MOHALI, IN</text>
+
+  <line x1="48" y1="78" x2="1152" y2="78" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <rect x="260" y="77.5" width="680" height="1" fill="url(#accent-dark)"/>
+
+  <text x="600" y="140" text-anchor="middle" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Rohit Sharma</text>
+  <text x="600" y="174" text-anchor="middle" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="0.8">Principal Security Architect · Ex-Deloitte VAPT · Founder, BhaaratXa Technologies</text>
+  <text x="600" y="206" text-anchor="middle" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15">Designing zero-trust AI agent runtimes, MCP protocol firewalls, isolated worktree tooling, and adversarial VAPT pipelines.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d4d4d8">
+    <rect x="76" y="232" width="244" height="34" rx="6" fill="#141417" stroke="#27272a" stroke-width="1"/>
+    <text x="198" y="253" text-anchor="middle">MCP ZERO-TRUST SUITE</text>
+
+    <rect x="344" y="232" width="244" height="34" rx="6" fill="#141417" stroke="#27272a" stroke-width="1"/>
+    <text x="466" y="253" text-anchor="middle">RED · BLUE · PURPLE OPS</text>
+
+    <rect x="612" y="232" width="244" height="34" rx="6" fill="#141417" stroke="#27272a" stroke-width="1"/>
+    <text x="734" y="253" text-anchor="middle">CERT-IN &amp; FORENSIC CUSTODY</text>
+
+    <rect x="880" y="232" width="244" height="34" rx="6" fill="#0d261d" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1002" y="253" text-anchor="middle" fill="#34d399">BHAARATXA WORKFORCE</text>
+  </g>
+</svg>

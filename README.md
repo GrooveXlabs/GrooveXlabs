@@ -1,156 +1,100 @@
 <div align="center">
+  <a href="https://www.bhaaratxa.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Rohit Sharma — GrooveXlabs Principal Security Architect" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=700&color=FF006E&center=true&vCenter=true&width=550&lines=GrooveXlabs+Password+Analyzer;Check+Strength.+Learn+Security." alt="Typing Animation" />
+  <br /><br />
 
-<br>
-
-<!-- Cyberpunk Banner -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=Password%20Strength%20Analyzer&fontSize=35&fontColor=00d4ff&animation=fadeIn&fontAlignY=55&desc=Security-first%20password%20complexity%20checker%20built%20for%20learning&descSize=14&descAlignY=75&descColor=a8a8b3" width="100%" />
-
-<br><br>
-
-<!-- Badges -->
-<a href="https://github.com/GrooveXlabs/GrooveXlabs">
-  <img src="https://img.shields.io/badge/🔒%20Security-First-ff006e?style=for-the-badge&labelColor=0f0c29" />
-</a>
-<a href="https://github.com/GrooveXlabs/GrooveXlabs">
-  <img src="https://img.shields.io/badge/🐍%20Python-3.10+-3776AB?style=for-the-badge&labelColor=0f0c29" />
-</a>
-<a href="https://github.com/GrooveXlabs/GrooveXlabs">
-  <img src="https://img.shields.io/badge/📡%20Open%20Source-Always-7b2cbf?style=for-the-badge&labelColor=0f0c29" />
-</a>
-<a href="LICENSE">
-  <img src="https://img.shields.io/badge/📜%20License-MIT-00d4ff?style=for-the-badge&labelColor=0f0c29" />
-</a>
-
-<br><br>
-
-<!-- Divider -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" />
-
+  <a href="https://www.bhaaratxa.com">
+    <img src="https://img.shields.io/badge/BhaaratXa_Platform-www.bhaaratxa.com-10B981?style=flat-square&labelColor=111114" alt="BhaaratXa Platform" />
+  </a>
+  <a href="https://www.bhaaratxa.com/security">
+    <img src="https://img.shields.io/badge/Security_Posture-Strict_CSP_%C2%B7_RFC_9116-18181B?style=flat-square&labelColor=111114" alt="Security Posture" />
+  </a>
+  <a href="https://www.bhaaratxa.com/case-studies">
+    <img src="https://img.shields.io/badge/Case_Studies-Cloud_%C2%B7_VAPT-18181B?style=flat-square&labelColor=111114" alt="Case Studies" />
+  </a>
+  <a href="mailto:contact@bhaaratxa.com">
+    <img src="https://img.shields.io/badge/Advisory-contact%40bhaaratxa.com-18181B?style=flat-square&labelColor=111114" alt="Contact" />
+  </a>
 </div>
 
-## 🔐 Overview
+---
 
-**GrooveXlabs Password Strength Analyzer** is a lightweight, educational Python tool that evaluates password security based on length, character diversity, and common weakness patterns. Built for learning cybersecurity fundamentals — because strong passwords are the first line of defense.
+### Executive Overview
+
+Principal Security Architect and founder building **[BhaaratXa Technologies](https://www.bhaaratxa.com)** — combining 4+ years of production cloud & enterprise systems engineering with enterprise Vulnerability Assessment and Penetration Testing (**Deloitte VAPT alumni**).
+
+Open-source engineering under **GrooveXlabs** focuses on securing the Model Context Protocol (**MCP**) attack surface, closing the red-to-purple-to-blue detection loop, and hardening local-first AI developer runtimes.
 
 ---
 
-## ✨ Features
+### Ecosystem Architecture
 
-| Check | Description | Points |
-|-------|-------------|--------|
-| **Length** | 8+ chars = +1, 12+ chars = +2 | 1–2 |
-| **Uppercase** | Contains `A–Z` | +1 |
-| **Lowercase** | Contains `a–z` | +1 |
-| **Digits** | Contains `0–9` | +1 |
-| **Special Chars** | Contains `!@#$%^&*(),.?":{}\|<>]` | +1 |
-| **Pattern Check** | No common weak patterns (`123`, `password`, `qwerty`, etc.) | +1 |
-
-**7 strength levels** from *Very Weak* → *Excellent*, with actionable feedback on every check.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+    <img alt="GrooveXlabs Defense-in-Depth Security Topology" src="./assets/architecture-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
-## 🚀 Quick Start
+### Open-Source Security & Infrastructure Stack
 
-```bash
-# Clone the repo
-git clone https://github.com/GrooveXlabs/GrooveXlabs.git
-cd GrooveXlabs
+#### 1. Zero-Trust MCP Security Suite
+| Repository | Role | Core Capabilities | Status |
+|---|---|---|---|
+| **[groovewall](https://github.com/GrooveXlabs/groovewall)** | Runtime Firewall | Zero-trust proxy enforcing tool-call boundaries & policy gates for MCP servers | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/groovewall?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[grooveguard](https://github.com/GrooveXlabs/grooveguard)** | Static Analyzer | Audits MCP manifests & codebases for SSRF, secret exposure, and CVE risks | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/grooveguard?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[groovehub](https://github.com/GrooveXlabs/groovehub)** | Trust Registry | FastAPI registry auto-scoring MCP servers with GrooveGuard + MITRE / Sigma output | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/groovehub?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[honeyclaw](https://github.com/GrooveXlabs/honeyclaw)** | Deception Canary | Traps and fingerprints unauthorized MCP clients and automated AI scrapers | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/honeyclaw?style=flat-square&color=10B981&labelColor=111114&label=updated) |
 
-# Run the CLI analyzer
-python password_checker.py
-```
+#### 2. Adversarial, Blue/Purple Team & Incident Engineering
+| Repository | Domain | Engineering Scope | Status |
+|---|---|---|---|
+| **[groovestrike](https://github.com/GrooveXlabs/groovestrike)** | Penetration Testing | Autonomous MCP-native pentest loop from finding discovery to verified defense | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/groovestrike?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[redtrack](https://github.com/GrooveXlabs/redtrack)** | Red Team Recon | Fast port enumeration, web fingerprinting, and MITRE ATT&CK attack-path mapping | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/redtrack?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[purpleforge](https://github.com/GrooveXlabs/purpleforge)** | Detection Engineering | Bridges offensive findings into Sigma detections, Atomic Red Team tests & gap reports | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/purpleforge?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[threathound](https://github.com/GrooveXlabs/threathound)** | Blue Team SOC | Windows event log hunting, IOC extraction, anomaly detection, and Sigma synthesis | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/threathound?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[certin-sentinel](https://github.com/GrooveXlabs/certin-sentinel)** | Incident Compliance | Triage, MITRE ATT&CK classification & 6-hour CERT-In / DPDP reporting workflow | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/certin-sentinel?style=flat-square&color=10B981&labelColor=111114&label=updated) |
+| **[forenchain](https://github.com/GrooveXlabs/forenchain)** | Digital Forensics | Cryptographic forensic evidence chain-of-custody ledger with integrity verification | ![Commit](https://img.shields.io/github/last-commit/GrooveXlabs/forenchain?style=flat-square&color=10B981&labelColor=111114&label=updated) |
 
-**Example:**
-```bash
-$ python password_checker.py
-Enter a password to test: MyS3cur3!P@ss
-
-Password Strength: Excellent
-Your password looks strong!
-```
-
----
-
-## 📊 Scoring Logic
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  Score  │  Rating                                            │
-├─────────────────────────────────────────────────────────────┤
-│   0     │  Very Weak  →  Immediately crackable               │
-│   1     │  Weak       →  Guessable in seconds                │
-│   2     │  Moderate   →  Resists basic attacks               │
-│   3     │  Good       →  Decent for low-risk accounts        │
-│   4     │  Strong     →  Brute-force resistant               │
-│   5     │  Very Strong→  Enterprise-grade                    │
-│   6     │  Excellent  →  Maximum entropy achieved            │
-└─────────────────────────────────────────────────────────────┘
-```
+#### 3. Resilient Runtime & AI Tooling Utilities
+| Repository | Focus | Technical Summary |
+|---|---|---|
+| **[groovelink](https://github.com/GrooveXlabs/groovelink)** | API Resilience | Circuit-breaker, exponential retry, rate-limiting & health-check client library |
+| **[groovefetch](https://github.com/GrooveXlabs/groovefetch)** | Structured Ingestion | Stealth Playwright extraction pipeline with strict schema validation for RAG |
+| **[toolsmith-agent](https://github.com/GrooveXlabs/toolsmith-agent)** | Tool Research | Autonomous architecture evaluation with multi-gate verification workflow |
+| **[bhaaratclaw](https://github.com/GrooveXlabs/bhaaratclaw)** | Local CLI Engine | Local-first Python autonomous CLI assistant & workflow runner |
+| **[security-notes](https://github.com/GrooveXlabs/security-notes)** | AppSec Reference | Concise architecture notes across networking, Linux internals, cryptography & VAPT |
 
 ---
 
-## 🛡️ Security Principles Applied
+### Commercial Flagship — BhaaratXa Technologies
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                     │
-│   🔐 NEVER TRUST INPUT     🛡️ LEAST PRIVILEGE     🧱 DEFENSE DEPTH │
-│                                                                     │
-│   🔒 PRIVACY BY DESIGN     ✅ SECURE BY DEFAULT    ⚠️ FAIL SECURELY │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
-> **Privacy Note:** This tool runs entirely offline. No passwords are ever transmitted, logged, or stored.
+- **[BhaaratXa Platform (`bhaaratxa.com`)](https://www.bhaaratxa.com)** — Hardened, build-time prerendered Cloudflare Pages web presence enforcing HSTS preload, `script-src 'self'`, `X-Frame-Options: DENY`, WebGL 3D enclave visualization, and RFC 9116 vulnerability disclosure (`/.well-known/security.txt`).
+- **Bhaaratxa Workforce (`v0.2.0`)** — Windows desktop AI engineering studio orchestrating isolated `bw/<agent>/<task>` Git worktrees, tri-engine execution (`NativeApiRunner`, ConPTY `OpenCodePtyRunner`, `AgyRunner`), write-only Windows DPAPI `KeyVault`, OTLP span budgets, and offline Ed25519 licensing.
 
 ---
 
-## 🗺️ Related GrooveXlabs Projects
+### Core Engineering Stack & Security Standards
 
-| Repository | Description |
-|---|---|
-| [simple-port-scanner](https://github.com/GrooveXlabs/simple-port-scanner) | Educational TCP port scanner |
-| [security-notes](https://github.com/GrooveXlabs/security-notes) | Curated cybersecurity learning notes |
-| [toolsmith-agent](https://github.com/GrooveXlabs/toolsmith-agent) | Autonomous tool discovery & builder |
-
----
-
-## 🧠 Learning Path
-
-1. **Start here** — Understand what makes passwords weak
-2. **Try the scanner** — Test your own passwords safely (offline!)
-3. **Read the code** — See how regex, scoring, and feedback loops work
-4. **Extend it** — Add dictionary checks, entropy calculation, or Have I Been Pwned integration
-
----
-
-## 🤝 Contributing
-
-Found a bug or want to add a new check? PRs are welcome!
-
-1. Fork the repo
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
+- **Application & Runtime:** `TypeScript`, `Python`, `Electron`, `React`, `PixiJS`, `FastAPI`, `Playwright`, `Node.js`
+- **Cloud & Security:** `AWS (IAM, VPC, WAF, CloudWatch)`, `Cloudflare Pages`, `OWASP Top 10`, `CVSS v3.1`, `MITRE ATT&CK`, `Sigma`, `Atomic Red Team`
+- **Core Invariants:** Zero-trust input boundaries (`Zod` / schema-strict), write-only OS credential custody (`DPAPI`), SSRF allowlisting, and immutable audit trails.
 
 ---
 
 <div align="center">
-
-<br>
-
-<sub>🔒 Built with security in mind. Open source by conviction.</sub>
-<br>
-<sub>Maintained by <strong>GrooveXlabs</strong></sub>
-
+  <sub>
+    <strong>Rohit Sharma</strong> · Principal Security Architect &amp; Founder, <a href="https://www.bhaaratxa.com">BhaaratXa Technologies</a> ·
+    <a href="mailto:contact@bhaaratxa.com">contact@bhaaratxa.com</a> ·
+    <a href="https://www.bhaaratxa.com/.well-known/security.txt">security.txt</a>
+  </sub>
 </div>
