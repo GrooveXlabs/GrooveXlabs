@@ -20,26 +20,26 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
   </circle>
   <text x="72" y="58" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.8">GROOVEXLABS · SECURITY ENGINEERING &amp; AI INFRASTRUCTURE</text>
-  <text x="1144" y="58" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">BHAARATXA TECHNOLOGIES · MOHALI, IN</text>
+  <text x="1144" y="58" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">BHAARATXA TECHNOLOGIES · CHANDIGARH, IN</text>
 
   <line x1="48" y1="78" x2="1152" y2="78" stroke="#e4e4e7" stroke-width="1"/>
   <rect x="260" y="77.5" width="680" height="1" fill="url(#accent-light)"/>
 
   <text x="600" y="140" text-anchor="middle" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Rohit Sharma</text>
   <text x="600" y="174" text-anchor="middle" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="0.8">Principal Security Architect · Ex-Deloitte VAPT · Founder, BhaaratXa Technologies</text>
-  <text x="600" y="206" text-anchor="middle" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15">Designing zero-trust AI agent runtimes, MCP protocol firewalls, isolated worktree tooling, and adversarial VAPT pipelines.</text>
+  <text x="600" y="206" text-anchor="middle" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15">Engineering local-first AI agent runtimes, MCP protocol firewalls, verifiable AppSec automation, and zero-trust cloud systems.</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#27272a">
-    <rect x="76" y="232" width="244" height="34" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1"/>
-    <text x="198" y="253" text-anchor="middle">MCP ZERO-TRUST SUITE</text>
+    <rect x="76" y="232" width="244" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="198" y="253" text-anchor="middle" fill="#047857">BHAARATXA WORKFORCE v0.3.2</text>
 
-    <rect x="344" y="232" width="244" height="34" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1"/>
-    <text x="466" y="253" text-anchor="middle">RED · BLUE · PURPLE OPS</text>
+    <rect x="344" y="232" width="244" height="34" rx="6" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="466" y="253" text-anchor="middle" fill="#b45309">MISSION HUD v0.2.0</text>
 
     <rect x="612" y="232" width="244" height="34" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1"/>
-    <text x="734" y="253" text-anchor="middle">CERT-IN &amp; FORENSIC CUSTODY</text>
+    <text x="734" y="253" text-anchor="middle">MCP ZERO-TRUST SUITE</text>
 
-    <rect x="880" y="232" width="244" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="1002" y="253" text-anchor="middle" fill="#047857">BHAARATXA WORKFORCE</text>
+    <rect x="880" y="232" width="244" height="34" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1"/>
+    <text x="1002" y="253" text-anchor="middle">RED · BLUE · PURPLE OPS</text>
   </g>
 </svg>

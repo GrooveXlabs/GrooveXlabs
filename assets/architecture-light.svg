@@ -39,12 +39,12 @@
   <text x="646" y="233" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">6h triage &amp; evidence chain custody</text>
 
   <rect x="920" y="56" width="244" height="196" rx="8" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="938" y="82" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">04 · RUNTIME &amp; STUDIO</text>
+  <text x="938" y="82" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">04 · AI WORKSTATIONS &amp; MCP</text>
   <line x1="938" y1="94" x2="1146" y2="94" stroke="#059669" stroke-opacity="0.25" stroke-width="1"/>
-  <text x="938" y="120" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">Bhaaratxa Workforce</text>
-  <text x="938" y="137" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Worktree AI engineering studio</text>
-  <text x="938" y="168" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">groovelink · groovefetch</text>
-  <text x="938" y="185" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Circuit-broken APIs &amp; RAG ingest</text>
-  <text x="938" y="216" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">toolsmith-agent · bhaaratclaw</text>
-  <text x="938" y="233" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Local CLI &amp; gated research</text>
+  <text x="938" y="120" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">bhaaratxa-workforce</text>
+  <text x="938" y="137" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Worktree studio &amp; bw CLI (v0.3.2)</text>
+  <text x="938" y="168" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">mission-hud</text>
+  <text x="938" y="185" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Sandboxed MCP canvas &amp; XState gates</text>
+  <text x="938" y="216" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="14" font-weight="600">groovelink · groovefetch</text>
+  <text x="938" y="233" fill="#3f3f46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="12">Circuit-broken APIs &amp; RAG ingest</text>
 </svg>
