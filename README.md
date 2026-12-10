@@ -12,6 +12,9 @@
   <a href="https://www.bhaaratxa.com/">
     <img src="https://img.shields.io/badge/BhaaratXa-www.bhaaratxa.com-10B981?style=flat-square&labelColor=111114" alt="BhaaratXa Platform" />
   </a>
+  <a href="https://github.com/GrooveXlabs/karo">
+    <img src="https://img.shields.io/badge/Karo-v0.2.0_Apache--2.0-10B981?style=flat-square&labelColor=111114" alt="Karo v0.2.0" />
+  </a>
   <a href="https://www.bhaaratxa.com/workforce/">
     <img src="https://img.shields.io/badge/Workforce_Studio-v0.3.2_Apache--2.0-18181B?style=flat-square&labelColor=111114" alt="Bhaaratxa Workforce Studio v0.3.2" />
   </a>
@@ -40,6 +43,7 @@ Engineering under **GrooveXlabs** focuses on local-first AI developer runtimes, 
 
 | Project | Release & CI | Core Architecture | Links |
 |---|---|---|---|
+| **[karo](https://github.com/GrooveXlabs/karo)** | [![CI](https://github.com/GrooveXlabs/karo/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/karo/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-10B981?style=flat-square&labelColor=111114) | Scope-locked AppSec workbench & deterministic patch-verification engine (`CLI + Electron Desktop`): 5x `exploit_fails` + `negative_control` + detached-worktree `revert_confirm`, 10-class HTTP/GraphQL bypass sweeps, bounded `cache-probe`, 16-provider `secretRef`-isolated secret validation, two-way SARIF 2.1.0, Ed25519 + NIST FIPS 204 `ML-DSA-65` bundles, `175/175` passing tests, and 15/15 StrykerJS mutation modules `>= 80%`. | [Repository](https://github.com/GrooveXlabs/karo) · [Architecture](https://github.com/GrooveXlabs/karo/blob/main/ARCHITECTURE.md) |
 | **[bhaaratxa-workforce](https://github.com/GrooveXlabs/bhaaratxa-workforce)** | [![CI](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.3.2-10B981?style=flat-square&labelColor=111114) | Multi-agent engineering studio & `bw` CLI orchestrating isolated `bw/<taskId>-<role>` Git worktrees, Windows `CurrentUser` DPAPI key custody, keyed HMAC-SHA256 `.bhaaratxa/audit/exec.jsonl`, SLSA build provenance, and 80 verified checks. | [Release v0.3.2](https://github.com/GrooveXlabs/bhaaratxa-workforce/releases/tag/v0.3.2) · [Docs](https://www.bhaaratxa.com/workforce/docs/) |
 | **[mission-hud](https://github.com/GrooveXlabs/mission-hud)** | [![CI](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-10B981?style=flat-square&labelColor=111114) | Always-on-top Electron companion HUD & Stdio MCP bridge featuring a `<iframe sandbox="allow-scripts">` (`connect-src 'none'`) Canvas, interactive `xstate` v5 + `@xyflow/react` workflow simulator, `timingSafeEqual` loopback auth, and `shell:false` SHA-256 `GateReceipt` verification. | [Architecture](https://github.com/GrooveXlabs/mission-hud/blob/main/ARCHITECTURE_MAP.md) · [Tag v0.2.0](https://github.com/GrooveXlabs/mission-hud/releases/tag/v0.2.0) |
 
@@ -99,7 +103,7 @@ Engineering under **GrooveXlabs** focuses on local-first AI developer runtimes, 
 ### Core Engineering Stack & Security Standards
 
 - **Application & Runtime:** `TypeScript`, `Python`, `Electron`, `React`, `XState`, `FastAPI`, `Playwright`, `Node.js`
-- **Cloud & Security:** `AWS (IAM, VPC, WAF, CloudWatch)`, `Cloudflare Pages`, `OWASP Top 10`, `CVSS v3.1`, `MITRE ATT&CK`, `Sigma`, `Atomic Red Team`
+- **Cloud & Security:** `AWS (IAM, VPC, WAF, CloudWatch)`, `Cloudflare Pages`, `OWASP Top 10`, `CVSS v3.1`, `MITRE ATT&CK`, `Sigma`, `Atomic Red Team`, `SARIF 2.1.0`, `ML-DSA-65`
 - **Core Invariants:** Zero-trust input boundaries (`Zod` / schema-strict), OS credential custody (`DPAPI` / `safeStorage`), SSRF host pinning, `shell:false` subprocess containment, and immutable hash-chained audit trails.
 
 ---
