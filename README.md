@@ -3,29 +3,29 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Rohit Sharma — GrooveXlabs Principal Security Architect" src="./assets/hero-dark.svg" width="100%" />
+      <img alt="Rohit Sharma - BhaaratXa Engineering & GrooveXlabs Open Source" src="./assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 
   <br /><br />
 
   <a href="https://www.bhaaratxa.com/">
-    <img src="https://img.shields.io/badge/BhaaratXa-www.bhaaratxa.com-10B981?style=flat-square&labelColor=111114" alt="BhaaratXa Platform" />
+    <img src="https://img.shields.io/badge/BhaaratXa-www.bhaaratxa.com-10B981?style=flat-square&labelColor=111114" alt="BhaaratXa Engineering" />
+  </a>
+  <a href="https://github.com/GrooveXlabs/bhaaratxa-workforce">
+    <img src="https://img.shields.io/badge/Workforce_Studio-v0.3.2_Apache--2.0-10B981?style=flat-square&labelColor=111114" alt="BhaaratXa Workforce Studio v0.3.2 Apache-2.0" />
   </a>
   <a href="https://github.com/GrooveXlabs/karo">
-    <img src="https://img.shields.io/badge/Karo-v0.2.0_Apache--2.0-10B981?style=flat-square&labelColor=111114" alt="Karo v0.2.0" />
-  </a>
-  <a href="https://www.bhaaratxa.com/workforce/">
-    <img src="https://img.shields.io/badge/Workforce_Studio-v0.3.2_Apache--2.0-18181B?style=flat-square&labelColor=111114" alt="Bhaaratxa Workforce Studio v0.3.2" />
+    <img src="https://img.shields.io/badge/Karo-v0.2.0_Apache--2.0-10B981?style=flat-square&labelColor=111114" alt="Karo v0.2.0 Apache-2.0" />
   </a>
   <a href="https://github.com/GrooveXlabs/mission-hud">
     <img src="https://img.shields.io/badge/Mission_HUD-v0.2.0_Apache--2.0-18181B?style=flat-square&labelColor=111114" alt="Mission HUD v0.2.0" />
   </a>
   <a href="https://www.bhaaratxa.com/security/">
-    <img src="https://img.shields.io/badge/Security-RFC_9116_%C2%B7_Strict_CSP-18181B?style=flat-square&labelColor=111114" alt="Security Posture" />
+    <img src="https://img.shields.io/badge/Security-RFC_9116_·_Strict_CSP-18181B?style=flat-square&labelColor=111114" alt="Security Posture" />
   </a>
   <a href="mailto:admin@bhaaratxa.com">
-    <img src="https://img.shields.io/badge/Advisory-admin%40bhaaratxa.com-18181B?style=flat-square&labelColor=111114" alt="Contact" />
+    <img src="https://img.shields.io/badge/Contact-admin%40bhaaratxa.com-18181B?style=flat-square&labelColor=111114" alt="Contact" />
   </a>
 </div>
 
@@ -33,85 +33,65 @@
 
 ### Executive Overview
 
-Principal Security Architect and founder building **[BhaaratXa Technologies](https://www.bhaaratxa.com/)** — combining 4+ years of production cloud and enterprise systems engineering with enterprise Vulnerability Assessment and Penetration Testing (**Deloitte VAPT alumni**).
+Principal Systems Architect and founder at **[BhaaratXa Technologies](https://www.bhaaratxa.com/)** (`Chandigarh, India`), building custom multi-tenant ERP and cloud systems inside client VPCs, hardening production AI and MCP workflows, and publishing open-source verification and engineering tools under **GrooveXlabs**.
 
-Engineering under **GrooveXlabs** focuses on local-first AI developer runtimes, securing the Model Context Protocol (**MCP**) perimeter, deterministic execution verification, and closing the red-to-purple-to-blue defense loop.
+* **Commercial Engineering ([bhaaratxa.com](https://www.bhaaratxa.com/)):** Custom enterprise platforms (`Go`, `TypeScript`, `Python`, `PostgreSQL RLS`, `Redis`), zero-markup BYOK AI gateways, and security remediation pull requests verified against reproducible exploits.
+* **Open-Source Focus (`Apache-2.0` / `MIT`):** Five actively curated repositories covering isolated agent worktree runtimes, deterministic patch verification, receipt-gated visual workflows, MCP egress firewalls, and India CERT-In / DPDP triage.
 
 ---
 
-### Flagship Open-Source Releases (`Apache-2.0`)
+### Flagship Open-Source Software (`$0 Apache-2.0`)
 
-| Project | Release & CI | Core Architecture | Links |
+| Repository | Release & Status | Architecture & Verified Controls | Links |
 |---|---|---|---|
-| **[karo](https://github.com/GrooveXlabs/karo)** | [![CI](https://github.com/GrooveXlabs/karo/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/karo/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-10B981?style=flat-square&labelColor=111114) | Scope-locked AppSec workbench & deterministic patch-verification engine (`CLI + Electron Desktop`): 5x `exploit_fails` + `negative_control` + detached-worktree `revert_confirm`, 10-class HTTP/GraphQL bypass sweeps, bounded `cache-probe`, 16-provider `secretRef`-isolated secret validation, two-way SARIF 2.1.0, Ed25519 + NIST FIPS 204 `ML-DSA-65` bundles, `175/175` passing tests, and 15/15 StrykerJS mutation modules `>= 80%`. | [Repository](https://github.com/GrooveXlabs/karo) · [Architecture](https://github.com/GrooveXlabs/karo/blob/main/ARCHITECTURE.md) |
-| **[bhaaratxa-workforce](https://github.com/GrooveXlabs/bhaaratxa-workforce)** | [![CI](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.3.2-10B981?style=flat-square&labelColor=111114) | Multi-agent engineering studio & `bw` CLI orchestrating isolated `bw/<taskId>-<role>` Git worktrees, Windows `CurrentUser` DPAPI key custody, keyed HMAC-SHA256 `.bhaaratxa/audit/exec.jsonl`, SLSA build provenance, and 80 verified checks. | [Release v0.3.2](https://github.com/GrooveXlabs/bhaaratxa-workforce/releases/tag/v0.3.2) · [Docs](https://www.bhaaratxa.com/workforce/docs/) |
-| **[mission-hud](https://github.com/GrooveXlabs/mission-hud)** | [![CI](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-10B981?style=flat-square&labelColor=111114) | Always-on-top Electron companion HUD & Stdio MCP bridge featuring a `<iframe sandbox="allow-scripts">` (`connect-src 'none'`) Canvas, interactive `xstate` v5 + `@xyflow/react` workflow simulator, `timingSafeEqual` loopback auth, and `shell:false` SHA-256 `GateReceipt` verification. | [Architecture](https://github.com/GrooveXlabs/mission-hud/blob/main/ARCHITECTURE_MAP.md) · [Tag v0.2.0](https://github.com/GrooveXlabs/mission-hud/releases/tag/v0.2.0) |
+| **[bhaaratxa-workforce](https://github.com/GrooveXlabs/bhaaratxa-workforce)** | [![CI Verification](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/bhaaratxa-workforce/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.3.2-10B981?style=flat-square&labelColor=111114) | Desktop + portable CLI (`bw`) isolating parallel coding agents in per-task `bw/<agentId>/<taskId>` Git worktrees with write-only Windows DPAPI key custody, `shell:false` containment, HMAC-SHA256 `.bhaaratxa/audit/exec.jsonl`, SLSA build provenance, and 80 passing Vitest checks across 16 suites. | [Workforce Page](https://www.bhaaratxa.com/workforce/) · [Docs](https://www.bhaaratxa.com/workforce/docs/) · [v0.3.2 Release](https://github.com/GrooveXlabs/bhaaratxa-workforce/releases/tag/v0.3.2) |
+| **[karo](https://github.com/GrooveXlabs/karo)** | ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-10B981?style=flat-square&labelColor=111114) | Scope-locked AppSec workbench (`CLI + Electron Desktop`): 16-rule `ScopeEngine`, DNS-pinned `ValidatingEgressProxy`, 5x `AssertionEngine` replays across 10 bypass classes, two-way SARIF 2.1.0, `Ed25519 + NIST FIPS 204 ML-DSA-65` evidence bundles, 175 checks across 41 suites, and `>= 80%` StrykerJS mutation threshold across 15 core modules. | [Karo Page](https://www.bhaaratxa.com/karo/) · [Architecture](https://github.com/GrooveXlabs/karo/blob/main/ARCHITECTURE.md) · [CI Spec](https://github.com/GrooveXlabs/karo/blob/main/.github/workflows/ci.yml) |
+| **[mission-hud](https://github.com/GrooveXlabs/mission-hud)** | [![CI Verification](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/mission-hud/actions/workflows/ci.yml) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-v0.2.0-18181B?style=flat-square&labelColor=111114) | Always-on-top Electron companion HUD & Stdio MCP bridge featuring `<iframe sandbox="allow-scripts">` (`connect-src 'none'`) canvas rendering, `xstate` v5 + `@xyflow/react` workflow simulation, `timingSafeEqual` loopback auth, and SHA-256 `GateReceipt` verification. | [Architecture](https://github.com/GrooveXlabs/mission-hud/blob/main/ARCHITECTURE_MAP.md) · [Tag v0.2.0](https://github.com/GrooveXlabs/mission-hud/releases/tag/v0.2.0) |
 
 ---
 
-### Ecosystem Architecture
+### Core Architecture Map
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-    <img alt="GrooveXlabs Defense-in-Depth Security Topology" src="./assets/architecture-dark.svg" width="100%" />
+    <img alt="GrooveXlabs Verified Open-Source & Cloud Security Topology" src="./assets/architecture-dark.svg" width="100%" />
   </picture>
 </div>
 
 ---
 
-### Open-Source Security & Infrastructure Stack
+### Supporting Open-Source Engineering (`MIT`)
 
-#### 1. Zero-Trust MCP Security Suite
-| Repository | Role | Core Capabilities | License |
+| Repository | Focus | Verified Scope | CI & License |
 |---|---|---|---|
-| **[groovewall](https://github.com/GrooveXlabs/groovewall)** | Runtime Firewall | Zero-trust proxy enforcing tool-call boundaries & policy gates for MCP servers | `MIT` |
-| **[grooveguard](https://github.com/GrooveXlabs/grooveguard)** | Static Analyzer | Audits MCP manifests & codebases for SSRF, secret exposure, and CVE risks | `MIT` |
-| **[groovehub](https://github.com/GrooveXlabs/groovehub)** | Trust Registry | FastAPI registry auto-scoring MCP servers with GrooveGuard + MITRE / Sigma output | `Open Source` |
-| **[honeyclaw](https://github.com/GrooveXlabs/honeyclaw)** | Deception Canary | Traps and fingerprints unauthorized MCP clients and automated AI scrapers | `MIT` |
-
-#### 2. Adversarial, Blue/Purple Team & Incident Engineering
-| Repository | Domain | Engineering Scope | License |
-|---|---|---|---|
-| **[groovestrike](https://github.com/GrooveXlabs/groovestrike)** | Penetration Testing | Autonomous MCP-native pentest loop from finding discovery to verified defense | `Open Source` |
-| **[redtrack](https://github.com/GrooveXlabs/redtrack)** | Red Team Recon | Fast port enumeration, service fingerprinting, and MITRE ATT&CK attack-path mapping | `MIT` |
-| **[purpleforge](https://github.com/GrooveXlabs/purpleforge)** | Detection Engineering | Bridges offensive findings into Sigma detections, Atomic Red Team tests & gap reports | `MIT` |
-| **[threathound](https://github.com/GrooveXlabs/threathound)** | Blue Team SOC | Windows event log hunting, IOC extraction, anomaly detection, and Sigma synthesis | `MIT` |
-| **[certin-sentinel](https://github.com/GrooveXlabs/certin-sentinel)** | Incident Compliance | Triage, MITRE ATT&CK classification & 6-hour CERT-In / DPDP reporting workflow | `MIT` |
-| **[forenchain](https://github.com/GrooveXlabs/forenchain)** | Digital Forensics | Cryptographic forensic evidence chain-of-custody ledger with integrity verification | `Open Source` |
-
-#### 3. Resilient Runtime & AI Tooling Utilities
-| Repository | Focus | Technical Summary |
-|---|---|---|
-| **[groovelink](https://github.com/GrooveXlabs/groovelink)** | API Resilience | Circuit-breaker, exponential retry, rate-limiting & health-check client library |
-| **[groovefetch](https://github.com/GrooveXlabs/groovefetch)** | Structured Ingestion | Adaptive Playwright extraction pipeline with strict schema validation for RAG |
-| **[toolsmith-agent](https://github.com/GrooveXlabs/toolsmith-agent)** | Tool Research | Autonomous architecture evaluation with multi-gate verification workflow |
-| **[bhaaratclaw](https://github.com/GrooveXlabs/bhaaratclaw)** | Local CLI Engine | Local-first Python autonomous CLI assistant & workflow runner |
-| **[security-notes](https://github.com/GrooveXlabs/security-notes)** | AppSec Reference | Concise architecture notes across networking, Linux internals, cryptography & VAPT |
+| **[groovewall](https://github.com/GrooveXlabs/groovewall)** | MCP Runtime Proxy | Zero-trust runtime proxy enforcing tool-call policy boundaries and egress guards for Model Context Protocol (MCP) servers (`Python`, `pytest`). | [![GrooveWall CI](https://github.com/GrooveXlabs/groovewall/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/groovewall/actions/workflows/ci.yml) `MIT` |
+| **[certin-sentinel](https://github.com/GrooveXlabs/certin-sentinel)** | Compliance Triage | Cyber incident triage, MITRE ATT&CK classification, and 6-hour India CERT-In / DPDP structured reporting automation (`Python`, `pytest`). | [![CERT-In Sentinel CI](https://github.com/GrooveXlabs/certin-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/GrooveXlabs/certin-sentinel/actions/workflows/ci.yml) `MIT` |
 
 ---
 
-### Production Platform & Engineering Research (`bhaaratxa.com`)
+### Platform, Portfolio & Research (`www.bhaaratxa.com`)
 
-- **[BhaaratXa Platform (`www.bhaaratxa.com`)](https://www.bhaaratxa.com/)** — Hardened 16-route build-time prerendered Cloudflare Pages platform enforcing strict `'self'` CSP, `X-Frame-Options: DENY`, `Cross-Origin-Opener-Policy: same-origin`, `Cross-Origin-Resource-Policy: same-origin`, HSTS (`max-age=31536000; includeSubDomains; preload`), and RFC 9116 [`/.well-known/security.txt`](https://www.bhaaratxa.com/.well-known/security.txt).
-- **[Engineering Research (`/insights/`)](https://www.bhaaratxa.com/insights/)** — Applied architecture monographs covering isolated Git worktrees + DPAPI key custody, zero-markup BYOK & SSRF-pinned MCP gateways, and OpenAI Python SDK structured output containment.
-- **[Advisory & Consulting (`/consulting/`)](https://www.bhaaratxa.com/consulting/)** — Custom enterprise systems, zero-trust VAPT remediation engineering, and deterministic AI workflow architecture.
+* **[BhaaratXa Products (`/products/`)](https://www.bhaaratxa.com/products/)** - Unified distribution hub for **Workforce** (`$0 Apache-2.0`) and **Karo** (`$0 Apache-2.0`).
+* **[Selected Builds (`/`)](https://www.bhaaratxa.com/#portfolio)** - Inspectable product architectures, Zero-Markup BYOK LLM & MCP Gateway blueprints, and multi-tenant PostgreSQL RLS + Redis NX stacks.
+* **[Engineering Insights (`/insights/`)](https://www.bhaaratxa.com/insights/)** - Deep dives covering stacked Git worktree isolation, 10-class bypass sweeps with `ML-DSA-65`, zero-markup BYOK routing, and strict web release invariants.
+* **[Security Posture (`/security/`)](https://www.bhaaratxa.com/security/)** - Strict `'self'` Content Security Policy, DNSSEC (`KeyTag 2371`), `X-Frame-Options: DENY`, HSTS, and RFC 9116 [`/.well-known/security.txt`](https://www.bhaaratxa.com/.well-known/security.txt).
 
 ---
 
-### Core Engineering Stack & Security Standards
+### Production Engineering Stack
 
-- **Application & Runtime:** `TypeScript`, `Python`, `Electron`, `React`, `XState`, `FastAPI`, `Playwright`, `Node.js`
-- **Cloud & Security:** `AWS (IAM, VPC, WAF, CloudWatch)`, `Cloudflare Pages`, `OWASP Top 10`, `CVSS v3.1`, `MITRE ATT&CK`, `Sigma`, `Atomic Red Team`, `SARIF 2.1.0`, `ML-DSA-65`
-- **Core Invariants:** Zero-trust input boundaries (`Zod` / schema-strict), OS credential custody (`DPAPI` / `safeStorage`), SSRF host pinning, `shell:false` subprocess containment, and immutable hash-chained audit trails.
+* **Languages & Runtimes:** `TypeScript`, `Node.js`, `Go`, `Python`, `Electron`, `React`, `PostgreSQL`, `Redis`
+* **Cloud & Edge:** `AWS (VPC, IAM, WAF)`, `Cloudflare Pages`, `Docker`, `Playwright`
+* **Security Invariants:** Row-Level Security (`RLS`), Redis `SetNX` idempotency, OS credential custody (`DPAPI` / `safeStorage`), SSRF host pinning, `shell:false` execution, and signed `Ed25519 + ML-DSA-65` bundles.
 
 ---
 
 <div align="center">
   <sub>
-    <strong>Rohit Sharma</strong> · Principal Security Architect &amp; Founder, <a href="https://www.bhaaratxa.com/">BhaaratXa Technologies</a> ·
+    <strong>Rohit Sharma</strong> · Founder &amp; Principal Systems Architect, <a href="https://www.bhaaratxa.com/">BhaaratXa Technologies</a> ·
     <a href="mailto:admin@bhaaratxa.com">admin@bhaaratxa.com</a> ·
-    <a href="https://www.bhaaratxa.com/.well-known/security.txt">security.txt</a>
+    <a href="https://www.bhaaratxa.com/consulting/">Book Architecture Call</a>
   </sub>
 </div>
